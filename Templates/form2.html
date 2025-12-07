@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form 2 - Upload Photo</title>
+</head>
+<body>
+    <h2>User Registration with Photo</h2>
+    <form action="/" method="post" enctype="multipart/form-data">
+        First Name: <input type="text" name="first_name" required><br>
+        Last Name: <input type="text" name="last_name" required><br>
+        Email: <input type="email" name="email" required><br>
+        Upload Photo: <input type="file" name="photo" accept="image/*" required><br>
+        <input type="submit" value="Submit">
+    </form>
+    <br>
+    <a href="/search">Search Users</a>
+</body>
+</html>
